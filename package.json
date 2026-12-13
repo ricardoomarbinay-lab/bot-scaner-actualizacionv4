@@ -1,0 +1,20 @@
+{
+  "name": "novacentinel-bot",
+  "version": "1.0.0",
+  "description": "Bot de la comunidad NovaCentinel - Scanner FiveM",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  },
+  "optionalDependencies": {
+    "tesseract.js": "^5.1.1"
+  }
+}
